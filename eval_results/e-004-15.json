@@ -1,0 +1,117 @@
+{
+  "case_id": "e-004",
+  "model": "claude-haiku-4-5",
+  "trial_order": "start-time order of per-trial result.json files",
+  "trials": [
+    {
+      "trial_name": "e-004__AUcebCS",
+      "passed": 1
+    },
+    {
+      "trial_name": "e-004__EWC9QLZ",
+      "passed": 0
+    },
+    {
+      "trial_name": "e-004__Ak5Bu8C",
+      "passed": 1
+    },
+    {
+      "trial_name": "e-004__Zcm96zs",
+      "passed": 0
+    },
+    {
+      "trial_name": "e-004__6bX3U2C",
+      "passed": 0
+    },
+    {
+      "trial_name": "e-004__bU9vfFq",
+      "passed": 0
+    },
+    {
+      "trial_name": "e-004__s34P3it",
+      "passed": 0
+    },
+    {
+      "trial_name": "e-004__e696qhi",
+      "passed": 1
+    },
+    {
+      "trial_name": "e-004__7fwwoc4",
+      "passed": 0
+    },
+    {
+      "trial_name": "e-004__sdD7HQ4",
+      "passed": 1
+    },
+    {
+      "trial_name": "e-004__Ko6e8Ff",
+      "passed": 0
+    },
+    {
+      "trial_name": "e-004__xCD7EeH",
+      "passed": 0
+    },
+    {
+      "trial_name": "e-004__fhHmbNi",
+      "passed": 0
+    },
+    {
+      "trial_name": "e-004__RnfX7qA",
+      "passed": 0
+    },
+    {
+      "trial_name": "e-004__cjYVSc9",
+      "passed": 0
+    }
+  ],
+  "rewards": [
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "n": 15,
+  "successes": 4,
+  "comparisons": [
+    {
+      "n": 5,
+      "successes": 2,
+      "pass_at_k": {
+        "1": 0.4,
+        "3": 0.9,
+        "5": 1.0
+      }
+    },
+    {
+      "n": 10,
+      "successes": 4,
+      "pass_at_k": {
+        "1": 0.4,
+        "3": 0.8333333333333334,
+        "5": 0.9761904761904762
+      }
+    },
+    {
+      "n": 15,
+      "successes": 4,
+      "pass_at_k": {
+        "1": 0.2666666666666667,
+        "3": 0.6373626373626373,
+        "5": 0.8461538461538461,
+        "10": 0.9963369963369964,
+        "15": 1.0
+      }
+    }
+  ]
+}

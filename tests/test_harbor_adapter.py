@@ -363,3 +363,31 @@ def test_summary_reads_per_trial_results_when_job_result_has_no_trial_list(
     )
 
     assert "| `e-501` | 4 | 5 |" in markdown
+
+
+def test_analysis_labels_trial_order_by_start_time_when_job_has_no_trial_list(
+    tmp_path: Path,
+) -> None:
+    job = tmp_path / "job"
+    job.mkdir()
+    (job / "result.json").write_text(json.dumps({"stats": {}}))
+    for attempt in range(15):
+        trial_dir = job / f"e-402__{attempt:02d}"
+        trial_dir.mkdir()
+        (trial_dir / "result.json").write_text(
+            json.dumps(
+                {
+                    "task_name": "cartwheel/evals__e-402",
+                    "trial_name": f"e-402__{attempt:02d}",
+                    "started_at": f"2026-01-01T00:00:{attempt:02d}",
+                    "verifier_result": {"rewards": {"reward": attempt % 2}},
+                    "agent_info": {"model_info": {"name": "provider-model"}},
+                    "exception_info": None,
+                }
+            )
+        )
+
+    result = analyze_capability_job(job, "e-402")
+
+    assert result["trial_order"] == "start-time order of per-trial result.json files"
+    assert result["trials"][0]["trial_name"] == "e-402__00"

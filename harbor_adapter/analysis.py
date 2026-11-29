@@ -82,7 +82,11 @@ def analyze_capability_job(
     return {
         "case_id": case_id,
         "model": next(iter(models)),
-        "trial_order": "result.json trial_results order",
+        "trial_order": (
+            "result.json trial_results order"
+            if result.get("trial_results")
+            else "start-time order of per-trial result.json files"
+        ),
         "trials": trial_records,
         "rewards": rewards,
         "n": len(rewards),
