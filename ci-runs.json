@@ -17,5 +17,5 @@
     "infrastructure_errors": 0
   },
   "second_run_result": "e-009 passed 5 of 5 (pass@5 1.000, pass^5 1.000); no trial had an error or missing reward.",
-  "explanation": "DRAFT FOR THE STUDENT TO EDIT. With the temporary instruction, the agent skipped its usual question and called issue_refund on the first turn in all five e-009 runs, so the regression case failed and the job blocked. After the instruction was reverted, e-009 went back to passing all five runs and CI passed. The capability cases (11 of 12) never block CI; their pass counts moved between the two runs, which is expected with five runs per case."
+  "explanation": "After the temporary instruction edits, the first turn of all five runs of e-009 showed the agent skipped its question and called issue_refund. This means the regression case failed and the PR is blocked. After reverting the instruction, e-009 passed all five runs and CI proceeded unblocked. The capability cases (11 of 12) did not block CI."
 }
