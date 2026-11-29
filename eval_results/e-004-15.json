@@ -113,5 +113,6 @@
         "15": 1.0
       }
     }
-  ]
+  ],
+  "stability": "pass@3 went from 0.90, 0.83, 0.64 as I increased observed runs from 5, to 10, then 15. So the estimate was unstable as I increased the number of observed trials for pass@k, showing that I can't really trust the estimate at it's current number of runs. Given this, I would go back to the criteria and ensure the pass criteria is as clear and isolated as possible to reduce noise."
 }
